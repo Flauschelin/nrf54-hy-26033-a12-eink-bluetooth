@@ -2,6 +2,8 @@
 
 Independent Kotlin/Android library for sending images to the **nRF54 HY-26033 A12** E-Ink (e-paper) display over **Bluetooth Low Energy (BLE)**. Tested with the **832 × 768**, four-color A12 on firmware **V1.1.0**. The project is community-developed and unaffiliated with the device manufacturer.
 
+**Internal testing only.** This publicly viewable repository is reserved for non-production testing by the project owner and authorized testers. See the [usage terms](LICENSE).
+
 | Capability | Support |
 | --- | --- |
 | Device information | Read model, hardware, firmware, battery level and stored image count |
