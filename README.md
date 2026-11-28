@@ -12,6 +12,10 @@ Independent Kotlin/Android library for sending images to the **nRF54 HY-26033 A1
 
 The A12 uses the Nordic UART Service over GATT. The image and carousel commands are device-specific. See the [observed BLE protocol](docs/ble-protocol.md) for details and test limitations.
 
+## How the protocol was determined
+
+The library’s device-specific code was written from scratch. The protocol was inferred entirely from captured Bluetooth Low Energy (BLE) traffic between the companion app and the display, then verified with independent transfers on physical hardware.
+
 ## Build
 
 Use JDK 17 or 21 and Android SDK 35.
